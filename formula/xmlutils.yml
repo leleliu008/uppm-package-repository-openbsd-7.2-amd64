@@ -1,5 +1,5 @@
 summary: A collections of command-line utilities provided by libxml2
 webpage: https://gitlab.gnome.org/GNOME/libxml2
-version: 2.15.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.2-amd64/releases/download/2026.12.25/xmlutils-2.15.3-openbsd-7.2-amd64.release.tar.xz
-bin-sha: a471355c9187bd019632d02c3019767949c55713a151e69db3995e650a74a2f7
+version: 2.15.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.2-amd64/releases/download/2027.01.01/xmlutils-2.15.4-openbsd-7.2-amd64.release.tar.xz
+bin-sha: 7e479ca25970fc0fd713c116d713a4674c109e62420c438a5d47a991db200434

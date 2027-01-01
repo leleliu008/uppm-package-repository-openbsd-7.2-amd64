@@ -1,5 +1,5 @@
 summary: Arbitrary precision numeric processing language
 webpage: https://www.gnu.org/software/bc
 version: 1.08.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.2-amd64/releases/download/2026.12.25/bc-1.08.2-openbsd-7.2-amd64.release.tar.xz
-bin-sha: 5496d33e73f52faaef67f951acc7da5ff1fcde96ea1291960ce78ff92aadfdcf
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.2-amd64/releases/download/2027.01.01/bc-1.08.2-openbsd-7.2-amd64.release.tar.xz
+bin-sha: 4bb0b7d79e76d64ba1194f4eebb68ac5df7a9936dcada6008e499bb59d461867

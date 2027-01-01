@@ -1,5 +1,5 @@
 summary: A collection of command-line tools for manipulating PostScript Type 1 fonts
 webpage: https://www.lcdf.org/type/
 version: 1.42
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.2-amd64/releases/download/2026.12.25/t1utils-1.42-openbsd-7.2-amd64.release.tar.xz
-bin-sha: 5b2a0c945f1dc1fe433783a18febdeb4e2a5a7e3fd9816b66004e76172d9d3f3
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.2-amd64/releases/download/2027.01.01/t1utils-1.42-openbsd-7.2-amd64.release.tar.xz
+bin-sha: 3f6456d2f4801a00f7b01987f68b8ed3d6c50ee128c5d037da20379e849ab465

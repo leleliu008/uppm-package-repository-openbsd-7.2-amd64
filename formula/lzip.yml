@@ -1,5 +1,5 @@
 summary: LZMA-based compression program similar to gzip or bzip2
 webpage: https://www.nongnu.org/lzip
 version: 1.26
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.2-amd64/releases/download/2026.12.25/lzip-1.26-openbsd-7.2-amd64.release.tar.xz
-bin-sha: 37b86d5fdf46a1c43c1e494e6393c5f35b3429e049367c62672ae93178980036
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.2-amd64/releases/download/2027.01.01/lzip-1.26-openbsd-7.2-amd64.release.tar.xz
+bin-sha: bb518822820196fd1d74defffdfa74e51efb6ed7181ed8863728d7ac8f572c10

@@ -1,5 +1,5 @@
 summary: Universal Prebuild Package Manager
 webpage: https://github.com/leleliu008/uppm
 version: 0.17.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.2-amd64/releases/download/2026.12.25/uppm-0.17.0-openbsd-7.2-amd64.release.tar.xz
-bin-sha: 405bf3673648b8a2940163e19987cdd7abf9b39891f982e21f48c00660bc758e
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.2-amd64/releases/download/2027.01.01/uppm-0.17.0-openbsd-7.2-amd64.release.tar.xz
+bin-sha: 503912452c381d50c81266a4dbc11dfe974c4307966b50d0b63bd6eada1f9d3f
